@@ -5,7 +5,7 @@ const SEO = ({ title, description, keywords, image, url, type = 'website' }) => 
     const siteTitle = "Sparkz | Elite Digital Presence";
     const fullTitle = title ? `${title} | ${siteTitle}` : siteTitle;
     const siteDescription = description || "Ignite your digital presence with Sparkz. We create elite personal, business, and portfolio websites.";
-    const siteKeywords = keywords || "web design, portfolio, digital presence, Sparkz";
+    const siteKeywords = keywords || "web design, portfolio, digital presence, Sparkz, websites service";
     const siteImage = image || "https://sparkzdigital.tech/og-image.jpg";
     const siteUrl = url ? `https://sparkzdigital.tech${url}` : "https://sparkzdigital.tech/";
 
